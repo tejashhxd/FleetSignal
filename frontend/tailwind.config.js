@@ -4,14 +4,17 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        display: ['Space Grotesk', 'Inter', 'sans-serif'],
-        mono: ['JetBrains Mono', 'monospace'],
+        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        display: ['"Outfit"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
       },
       colors: {
-        obsidian: '#070B12',
-        panel: '#0D131F',
-        panelElevated: '#131C2E',
+        arena: '#164B91',
+        cobalt: '#1D4ED8',
+        skyaccent: '#0EA5E9',
+        ice: '#EFF6FF',
+        frost: '#F6FAFF',
+        ink: '#0B192C',
       },
     },
   },
