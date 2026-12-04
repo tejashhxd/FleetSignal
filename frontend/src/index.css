@@ -150,7 +150,16 @@
   animation: shimmerBar 5s ease infinite;
 }
 
-/* Custom car cursor mode on fine-pointer desktops */
+/* Hide native scrollbar so the vertical Car Scrollbar serves as the page scrollbar */
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom car cursor mode when the car comes from the scrollbar into the page */
 .car-cursor-active,
 .car-cursor-active * {
   cursor: none !important;
